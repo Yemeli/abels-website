@@ -35,6 +35,8 @@ jobs:
           echo "Site source: $src"
           ls -la "$src"
           rsync -a --exclude '.git/' --exclude '.github/' "$src"/ _site/
+          find _site -type f \( -name '*.html' -o -name '*.css' -o -name '*.js' -o -name '*.webmanifest' \) -exec perl -i -pe 's#((?:href|src|action|poster|content|srcset)=["\x27])/(?![/]|abels-website/)#$1/abels-website/#g; s#url\((["\x27]?)/(?![/]|abels-website/)#url($1/abels-website/#g; s#(["\x27`])/(assets|contact|services|secteurs|realisations|mentions-legales)/#$1/abels-website/$2/#g' {} +
+          grep -o 'href="[^"]*tpl-index[^"]*"' _site/index.html || true
           rsync -a --exclude '.git/' --exclude '.github/' "$src"/ ./
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
