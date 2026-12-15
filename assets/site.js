@@ -228,17 +228,17 @@ document.querySelectorAll('form.audit').forEach(function(f){f.addEventListener('
 
   /* Contact form → WhatsApp */
   const form = $("#contactForm");
-  form.addEventListener("submit", e => {
+  if (form) form.addEventListener("submit", e => {
     e.preventDefault();
     if (!form.reportValidity()) return;
     const d = new FormData(form), v = k => String(d.get(k) || "").trim();
     const msg = [
-      "Bonjour Milo et Kelvyn,", "",
-      "Je m'appelle " + v("fullName") + ".",
+      "Bonjour Abels IT Solutions,", "",
+      "Je m'appelle " + (v("nom") || v("fullName")) + ".",
       "Adresse e-mail : " + v("email"),
       "Service souhaité : " + v("service"), "",
       "Voici ma demande :", v("message")
     ].join("\n");
-    window.open("https://wa.me/237691184228?text=" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
+    window.open("https://wa.me/237679767912?text=" + encodeURIComponent(msg), "_blank", "noopener,noreferrer");
   });
 })();
