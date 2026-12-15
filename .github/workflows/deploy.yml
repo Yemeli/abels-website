@@ -1,0 +1,48 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip site and publish contents
+        run: |
+          mkdir -p /tmp/extracted _site
+          unzip -o abels-v7-tight-deploy.zip -d /tmp/extracted
+          rm -rf /tmp/extracted/__MACOSX
+          src=/tmp/extracted
+          if [ ! -f "$src/index.html" ] && [ ! -f "$src/index.htm" ]; then
+            inner=$(find /tmp/extracted -mindepth 2 -maxdepth 4 \( -name index.html -o -name index.htm \) | head -n 1)
+            if [ -n "$inner" ]; then src=$(dirname "$inner"); fi
+          fi
+          echo "Site source: $src"
+          ls -la "$src"
+          rsync -a --exclude '.git/' --exclude '.github/' "$src"/ _site/
+          rsync -a --exclude '.git/' --exclude '.github/' "$src"/ ./
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- ':!_site'
+          if git diff --cached --quiet; then echo "No extracted changes"; else git commit -m "Add site contents from zip"; git push; fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
