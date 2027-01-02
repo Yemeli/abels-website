@@ -65,7 +65,7 @@
     if (loading) return;
     loading = true;
     var s = document.createElement("script");
-    s.src = "/assets/i18n-en.js";
+    s.src = "/assets/i18n-en.js?v=20270102e";
     s.onload = function () { loading = false; cb(); };
     s.onerror = function () { loading = false; };
     document.head.appendChild(s);
