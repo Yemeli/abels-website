@@ -280,7 +280,7 @@
 
   // Form submit -> WhatsApp
   const form=$('#contactForm');
-  if(form)form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const d=new FormData(form),v=k=>String(d.get(k)||'').trim();const msg=['Bonjour Abels IT Solutions,','',"Je m'appelle "+v('fullName')+'.','Adresse e-mail : '+v('email'),'Service souhaité : '+v('service'),'','Voici ma demande :',v('message')].join('\n');window.open('https://wa.me/237679767912?text='+encodeURIComponent(msg),'_blank','noopener,noreferrer');});
+  if(form)form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const d=new FormData(form),v=k=>String(d.get(k)||'').trim();const msg=['Bonjour Abels IT Solutions,','',"Je m'appelle "+v('nom')+'.','Adresse e-mail : '+v('email'),'Service souhaité : '+v('service'),'','Voici ma demande :',v('message')].join('\n');window.open('https://wa.me/237679767912?text='+encodeURIComponent(msg),'_blank','noopener,noreferrer');});
 
   // Smooth anchor scroll
   $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const target=$(a.getAttribute('href'));if(target){e.preventDefault();target.scrollIntoView({behavior:reduceMotion?'auto':'smooth',block:'start'});}}));
