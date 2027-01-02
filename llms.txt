@@ -23,6 +23,19 @@
 - [Réseaux sociaux](https://abelsitsolutions.com/services/reseaux-sociaux/) : Facebook, Instagram, TikTok, LinkedIn orientés clients — dès 75 000 FCFA
 - [Maintenance & support](https://abelsitsolutions.com/services/maintenance/) : mises à jour, sauvegardes, vitesse, sécurité — dès 25 000 FCFA/mois
 
+- [Publicité Meta & Google Ads](https://abelsitsolutions.com/services/publicite-meta-google/) : Des campagnes pensées pour générer des demandes qualifiées, pas seulement des clics — sur Facebook, Instagram et Google. — dès 75 000 FCFA
+- [Boutique Shopify & dropshipping](https://abelsitsolutions.com/services/shopify-dropshipping/) : Une boutique en ligne professionnelle, prête à vendre, sans stock à gérer au départ. — dès 200 000 FCFA
+- [Tunnel de vente Systeme.io](https://abelsitsolutions.com/services/tunnel-vente-systeme-io/) : Un parcours guidé, de la page de capture au paiement, pour vendre vos offres sans bricolage technique. — dès 100 000 FCFA
+- [Branding, logo & identité visuelle](https://abelsitsolutions.com/services/branding-logo-identite/) : Une image de marque cohérente et professionnelle, qui inspire confiance dès le premier regard. — dès 50 000 FCFA
+- [Vidéo & contenu qui vend](https://abelsitsolutions.com/services/video-contenu/) : Des vidéos courtes, claires et pensées pour transformer l’attention en demandes concrètes. — dès 50 000 FCFA
+- [CRM & relation client](https://abelsitsolutions.com/services/crm-relation-client/) : Tous vos prospects, clients et relances au même endroit, sans rien laisser passer. — dès 150 000 FCFA
+- [Email marketing & newsletters](https://abelsitsolutions.com/services/email-marketing/) : Restez présent dans la boîte de réception de vos clients, avec des messages qu’ils ouvrent vraiment. — dès 75 000 FCFA
+- [Tableaux de bord & data](https://abelsitsolutions.com/services/tableaux-de-bord-data/) : Vos chiffres essentiels, à jour et lisibles en un coup d’œil, pour décider sans deviner. — dès 150 000 FCFA
+- [Audit cybersécurité](https://abelsitsolutions.com/services/audit-cybersecurite/) : Trouvez les failles avant qu'elles ne coûtent cher à votre entreprise. — dès 100 000 FCFA
+- [Application mobile Flutter](https://abelsitsolutions.com/services/application-mobile-flutter/) : Une seule application, Android et iOS, pensée pour vos utilisateurs réels. — dès 500 000 FCFA
+- [Site WordPress](https://abelsitsolutions.com/services/wordpress/) : Un site professionnel que vous pouvez mettre à jour vous-même, sans coder. — dès 100 000 FCFA
+- [Formation IA pour équipes](https://abelsitsolutions.com/services/formation-ia-equipes/) : Vos équipes produisent plus vite, avec l'IA comme outil — pas comme gadget. — dès 50 000 FCFA
+
 ## Formations IT
 - [Formation IA & prompting](https://abelsitsolutions.com/formation/ia-prompting/) — dès 50 000 FCFA
 - [Formation Automatisation n8n](https://abelsitsolutions.com/formation/automatisation-n8n/) — sur devis
@@ -38,23 +51,34 @@
 - [À propos](https://abelsitsolutions.com/a-propos/)
 - [Contact / audit gratuit](https://abelsitsolutions.com/contact/)
 
-## Blog (articles d'expert, français)
+## Blog (articles d’expert, français)
 - [Blog](https://abelsitsolutions.com/blog/)
-- [SEO, AEO, GEO : les 3 référencements en 2026](https://abelsitsolutions.com/blog/seo-aeo-geo-2026/)
+- [Agence digitale à Yaoundé : les 7 questions à poser avant de payer](https://abelsitsolutions.com/blog/agence-digitale-yaounde-7-questions-avant-de-payer/)
+- [Agence SEO à Yaoundé : quand un client cherche sur Google, trouve-t-il votre entreprise ou votre concurrent ?](https://abelsitsolutions.com/blog/agence-seo-yaounde-client-cherche-google-trouve-concurrent/)
 - [Automatisation WhatsApp pour hôtels et restaurants au Cameroun](https://abelsitsolutions.com/blog/automatisation-whatsapp-hotels-restaurants-cameroun/)
-- [Fiche Google Business : être trouvé à Yaoundé](https://abelsitsolutions.com/blog/fiche-google-business-etre-trouve-yaounde/)
 - [Avis clients automatiques : la machine à 5 étoiles](https://abelsitsolutions.com/blog/avis-clients-automatiques-machine-5-etoiles/)
+- [Bonne année 2027 : les 7 décisions digitales qui vont faire grandir votre entreprise au Cameroun](https://abelsitsolutions.com/blog/bonne-annee-2027-decisions-digitales-entreprise-cameroun/)
+- [Boutique en ligne au Cameroun : pourquoi vos produits se regardent mais ne se commandent pas](https://abelsitsolutions.com/blog/boutique-en-ligne-cameroun-produits-commandes-whatsapp/)
+- [Centre de formation au Cameroun : les inscriptions se perdent entre le premier message WhatsApp et le jour du cours](https://abelsitsolutions.com/blog/centre-formation-cameroun-inscriptions-whatsapp-qualification-rappel/)
+- [Chatbot WhatsApp au Cameroun : le client qui écrit « prix ? » à 21h ne doit pas attendre demain](https://abelsitsolutions.com/blog/chatbot-whatsapp-cameroun-client-prix-soir-reponse-immediate/)
 - [Combien coûte un site web au Cameroun en 2026 ?](https://abelsitsolutions.com/blog/combien-coute-site-web-cameroun-2026/)
-- [IA et prompting pour PME : gagner du temps sur vos documents](https://abelsitsolutions.com/blog/ia-prompting-pme-gagner-temps-documents/)
-
-- [WhatsApp Business bloqué : les vraies causes et comment l’éviter au Cameroun](https://abelsitsolutions.com/blog/whatsapp-business-bloque-causes-eviter-cameroun/)
-- [Automatisation WhatsApp pour TPE au Cameroun](https://abelsitsolutions.com/blog/whatsapp-automatisation-tpe-cameroun/)
-
+- [Comment reconnaître un bon formateur à Yaoundé : formation marketing digital, automatisation et intelligence artificielle](https://abelsitsolutions.com/blog/comment-reconnaitre-bon-formateur-formation-yaounde/)
+- [Création de site web à Yaoundé : WordPress ou codage brut, que choisir pour votre entreprise ?](https://abelsitsolutions.com/blog/creation-site-web-yaounde-wordpress-ou-codage-brut/)
+- [Fiche Google Business : être trouvé à Yaoundé](https://abelsitsolutions.com/blog/fiche-google-business-etre-trouve-yaounde/)
+- [Formation marketing digital à Yaoundé : le dirigeant qui paie sa publicité sans savoir la piloter perd deux fois](https://abelsitsolutions.com/blog/formation-marketing-digital-yaounde-dirigeant-piloter-sa-publicite/)
+- [Formation marketing digital à Yaoundé : pourquoi vos messages WhatsApp ne deviennent pas des clients](https://abelsitsolutions.com/blog/formation-marketing-digital-yaounde-messages-whatsapp-pas-clients/)
 - [Hôtel au Cameroun : recevoir des réservations directes sans payer la commission Booking](https://abelsitsolutions.com/blog/hotel-cameroun-reservations-directes-sans-commission-booking/)
+- [Hôtel : les demandes de réservation arrivent la nuit, votre réception dort — confirmez sur WhatsApp et réduisez les no-show](https://abelsitsolutions.com/blog/hotel-reservations-nuit-whatsapp-confirmation-no-show/)
+- [IA et prompting pour PME : gagner du temps sur vos documents](https://abelsitsolutions.com/blog/ia-prompting-pme-gagner-temps-documents/)
+- [Publicité Facebook au Cameroun : pourquoi les clients écrivent sur WhatsApp mais n'achètent pas — les 5 fuites à fermer](https://abelsitsolutions.com/blog/publicite-facebook-cameroun-clients-ecrivent-whatsapp-5-fuites/)
+- [SEO, AEO, GEO : les 3 référencements en 2026](https://abelsitsolutions.com/blog/seo-aeo-geo-2026/)
+- [Automatisation WhatsApp pour TPE au Cameroun : répondre, vendre et relancer sans y passer la journée](https://abelsitsolutions.com/blog/whatsapp-automatisation-tpe-cameroun/)
+- [WhatsApp Business bloqué : les vraies causes et comment l’éviter au Cameroun](https://abelsitsolutions.com/blog/whatsapp-business-bloque-causes-eviter-cameroun/)
 
 ## Auteur et pages légales
 - [Cedrique, auteur et fondateur](https://abelsitsolutions.com/auteur/cedrique/)
 - [Politique de confidentialité](https://abelsitsolutions.com/confidentialite/)
+- [Mentions légales](https://abelsitsolutions.com/mentions-legales/)
 - [Conditions de service](https://abelsitsolutions.com/conditions/)
 
 ## Profils officiels
@@ -63,18 +87,6 @@
 - Facebook : https://www.facebook.com/AbelsITSolutions
 - Instagram : https://www.instagram.com/abelcedrique
 - TikTok : https://www.tiktok.com/@abelcedrique
-- [Publicité Meta & Google Ads](https://abelsitsolutions.com/services/publicite-meta-google/) : Des campagnes pensées pour générer des demandes qualifiées, pas seulement des clics — sur Facebook, Instagram et Google. — dès 75 000 FCFA
-- [Boutique Shopify & dropshipping](https://abelsitsolutions.com/services/shopify-dropshipping/) : Une boutique en ligne professionnelle, prête à vendre, sans stock à gérer au départ. — dès 200 000 FCFA
-- [Tunnel de vente Systeme.io](https://abelsitsolutions.com/services/tunnel-vente-systeme-io/) : Un parcours guidé, de la page de capture au paiement, pour vendre vos offres sans bricolage technique. — dès 100 000 FCFA
-- [Branding, logo & identité visuelle](https://abelsitsolutions.com/services/branding-logo-identite/) : Une image de marque cohérente et professionnelle, qui inspire confiance dès le premier regard. — dès 50 000 FCFA
-- [Vidéo & contenu qui vend](https://abelsitsolutions.com/services/video-contenu/) : Des vidéos courtes, claires et pensées pour transformer l’attention en demandes concrètes. — dès 50 000 FCFA
-- [CRM & relation client](https://abelsitsolutions.com/services/crm-relation-client/) : Tous vos prospects, clients et relances au même endroit, sans rien laisser passer. — dès 150 000 FCFA
-- [Email marketing & newsletters](https://abelsitsolutions.com/services/email-marketing/) : Restez présent dans la boîte de réception de vos clients, avec des messages qu’ils ouvrent vraiment. — dès 75 000 FCFA
-- [Tableaux de bord & data](https://abelsitsolutions.com/services/tableaux-de-bord-data/) : Vos chiffres essentiels, à jour et lisibles en un coup d’œil, pour décider sans deviner. — dès 150 000 FCFA
-- [Audit cybersécurité](https://abelsitsolutions.com/services/audit-cybersecurite/) : Trouvez les failles avant qu'elles ne coûtent cher à votre entreprise. — dès 100 000 FCFA
-- [Application mobile Flutter](https://abelsitsolutions.com/services/application-mobile-flutter/) : Une seule application, Android et iOS, pensée pour vos utilisateurs réels. — dès 500 000 FCFA
-- [Site WordPress](https://abelsitsolutions.com/services/wordpress/) : Un site professionnel que vous pouvez mettre à jour vous-même, sans coder. — dès 100 000 FCFA
-- [Formation IA pour équipes](https://abelsitsolutions.com/services/formation-ia-equipes/) : Vos équipes produisent plus vite, avec l'IA comme outil — pas comme gadget. — dès 50 000 FCFA
 
 ## Pages mots-clés locales
 - [Création de site web à Yaoundé](https://abelsitsolutions.com/creation-site-web-yaounde/) : dès 150 000 FCFA
